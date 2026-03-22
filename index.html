@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 7 Months!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #ffe5ec; /* Soft pink background */
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(255, 77, 109, 0.2);
+            max-width: 450px;
+            width: 85%;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hidden { display: none !important; }
+
+        h1 { color: #ff4d6d; margin-bottom: 20px; }
+        p { color: #4a4a4a; font-size: 1.1rem; line-height: 1.6; }
+
+        .btn {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: transform 0.2s ease;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        #noBtn {
+            background-color: #adb5bd;
+            position: relative;
+            z-index: 999;
+        }
+
+        .anniversary-text {
+            text-align: left;
+            font-style: italic;
+            color: #594145;
+            background: #fffafa;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px dashed #ffb3c1;
+            margin-top: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+            white-space: pre-wrap; 
+        }
+
+        #currentTime {
+            font-size: 0.9rem;
+            color: #ff4d6d;
+            margin-bottom: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .heart-icon {
+            font-size: 3rem;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="container">
+        <h1>Heyy, My sweet boyy❤️</h1>
+        <p>I made something for our 7 months anni. Click the arrow, bbyy</p>
+        <button class="btn" onclick="showPage(2)">Next Page ➔</button>
+    </div>
+
+    <div id="page2" class="container hidden">
+        <h1>Really quick question... <br> Do you love me? </h1>
+        <div style="margin-top: 50px; min-height: 150px; position: relative;">
+            <button id="yesBtn" class="btn" onclick="showPage(3)">Yess</button>
+            <button id="noBtn" class="btn" onmouseover="moveNo()" onclick="moveNo()">No</button>
+        </div>
+    </div>
+
+    <div id="page3" class="container hidden">
+        <div id="currentTime"></div>
+        <div class="heart-icon">💖</div>
+        <h1>Happy 7 Months, my lovee!</h1>
+        
+        <div class="anniversary-text">
+Happy 7 months, my sweet bby! 
+
+Happy seven months, Eren, my sweet boy. I know this text might seem like a lot, but honestly, even a million words wouldn't be enough to explain how much you mean to me. I wanted to sit down and really pour my whole heart out because these past seven months have been the most incredible months of my life. From the moment you walked into my life, everything changed. You aren't just my boyfriend, you’re the place where I feel safest, my best friend, and the person who makes every single day worth waking up for. Happy seven months, lovee. I still think back to when we first started talking. I remember the butterflies and that nervous excitement of getting to know you. Every good morning text from you became the highlight of my day. I didn't know back then that you’d become my whole world, but looking back, it feels like it was always meant to be. My sweet bby, you have this way of making me feel seen and understood in a way nobody else ever has. Those early days were just the start of this beautiful story we’re writing together. There’s a reason I call you my sweet boy, Eren. It’s in the way you look at me when you think I’m not noticing. It’s the way you listen to me rant about my day, or how you know exactly what to say to make me smile when I’m feeling down. You have such a kind, gentle soul. In a world that can be so loud and chaotic, you’re my peace. You handle my heart with so much care, and I want you to know that I will never take that for granted. You are the most thoughtful, amazing person I’ve ever met. I want all the little moments with you. I want to fall asleep thinking about you and wake up with you already on my mind. I want to hear your voice and feel instantly calm. I want to sit with you doing absolutely nothing and still feel like it’s the best part of my day just because it’s you. I want it to be your hand I’m holding, your voice I’m listening to, your name I say without even thinking. I want you to be part of everything in my life. Sometimes I think about how we even found each other and it just makes me feel so grateful. Out of everyone in the world, it’s you. I wouldn’t change that for anything. Meeting you really was one of the best things that’s ever happened to me. You mean so much to me in a way I can’t even fully put into words. I care about everything when it comes to you, your thoughts, your feelings, your happiness, your well-being. The little things about you don’t go unnoticed. I keep them close to my heart. You’re not just someone I love, you’re someone I truly value, and I never want to lose you. Seven months might not seem like a lifetime to some people, but look at how much we’ve grown. We’ve shared so many stupid jokes that made our stomachs hurt, and we’ve supported each other through really hard moments. I’ve learned so much about you, your dreams, your fears, and the little habits that make you who you are. And the more I learn, the more I fall for you. Being with you, love, has taught me what real love looks like. It’s not just about the easy days, it’s about how we choose each other every single day no matter what. I love the little things about us, Eren. I love our inside jokes that nobody else would understand. I love the way it feels when we're just together, not even needing to say anything because being in your presence is enough. I love how you make me feel like I don’t need to be scared to be my actual, authentic self. You don’t ask me to be anyone else, you love me for exactly who I am, and that is the greatest gift I could ever have received from you. As we celebrate seven months, I can’t help but get excited about the future. I want to experience every season with you. I want to see sunsets with you, go on more dates, and continue to build this life together. There are so many memories we haven't even made yet, and the thought of experiencing them all with you by my side makes me so happy. You are really my forever, and I’m so ready for month eight, month nine, and every year after that. I hope you know that I genuinely love you so much. I know we’ve both made mistakes before, but I’m so glad we got through them together. I’m sorry if I ever come off annoying or act a little dumb sometimes. I think it’s just because I don’t always know how to act around you. You make me nervous in a good way. At the beginning, I was scared I’d mess things up and lose you, but after these seven months, I’ve gotten to know your heart. I know you’re not that kind of person. You’re so sweet to me and you always try your best. You’re the kind of person who would do anything just to see me happy, and you’re the first person who made me feel like love is real and that loving me isn’t something difficult. I sometimes think about what my life would be like if I never met you and it just feels weird. I can’t really picture it anymore. You’ve become part of everything without me even noticing when it happened. You’re in my thoughts, my everyday life, the little things that make me happy. It all just kind of includes you now. And honestly I don’t ever want to know what it feels like to not have you in my life. I’m gonna be really honest with you, bby. I know I’m not perfect, and I mess up sometimes. There are moments where I overreact or don’t say things the way I should, and I’m really sorry if that ever makes you feel stressed or like you’re carrying something heavy because of me. I never want you to feel like you have to be careful with how you act or what you say around me. You mean so much to me, more than I can really put into words. I care about you a lot, like genuinely. I care about your day, the things you’re into, what makes you happy, even the little things you don’t like. It all matters to me because it’s you. You’re not just someone I love, you’re someone I truly value, and I don’t ever want to lose that. Thank you for loving me, for choosing me, and for being my Eren. I will never take you for granted. I love you more than I ever thought I could love someone. I love you so much my sweet boy, my baby Happy seven months my love
+        </div>
+    </div>
+
+    <script>
+        let yesScale = 1;
+        let noScale = 1;
+
+        // Function to switch between pages
+        function showPage(num) {
+            document.querySelectorAll('.container').forEach(c => c.classList.add('hidden'));
+            document.getElementById('page' + num).classList.remove('hidden');
+        }
+
+        // Function to make the "No" button move and "Yes" grow
+        function moveNo() {
+            const noBtn = document.getElementById('noBtn');
+            const yesBtn = document.getElementById('yesBtn');
+
+            yesScale += 0.3;
+            yesBtn.style.transform = `scale(${yesScale})`;
+
+            noScale -= 0.1;
+            if (noScale < 0.3) noScale = 0.3; 
+            noBtn.style.transform = `scale(${noScale})`;
+
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 50);
+            
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+        }
+
+        // Real-time clock function
+        function showTime() {
+            const timeElement = document.getElementById('currentTime');
+            if (timeElement) {
+                // Using toLocaleString makes it look a bit friendlier than UTC
+                timeElement.innerHTML = new Date().toLocaleString();
+            }
+        }
+
+        // Initialize clock
+        showTime();
+        setInterval(showTime, 1000);
+    </script>
+</body>
+</html>
